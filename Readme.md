@@ -40,14 +40,14 @@ This repository **does not contain implementation code**. It is an exercise in a
 The following diagram illustrates the interactions between the actors and the system's core functionalities.
 
 _(Here you will add your Use Case Diagram image)_
-`![Use Case Diagram](/SmileCare%20usecase%20diagram.png)`
+![Use Case Diagram](/SmileCare%20usecase%20diagram.png)
 
 ## Class Diagram
 
 The class diagram models the static structure of the system, including the main classes, their attributes, methods, and the relationships between them.
 
 _(Here you will add your Class Diagram image)_
-`![Class Diagram](/Smilecare%20class%20diagram_.drawio.png)`
+![Class Diagram](/Smilecare%20class%20diagram_.drawio.png)
 
 ## Key Object-Oriented & Design Concepts Applied
 
